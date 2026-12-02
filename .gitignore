@@ -3,6 +3,8 @@ samples/**/*.sys
 samples/**/*.exe
 samples/**/*.dll
 samples/**/*.sig
+samples/**/*.bin
+*.unpacked.bin
 
 # Python / IDE / OS artifacts
 __pycache__/
