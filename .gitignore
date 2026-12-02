@@ -1,0 +1,14 @@
+# Ignored large/proprietary binaries (keep repo clean & within GitHub limits)
+samples/**/*.sys
+samples/**/*.exe
+samples/**/*.dll
+samples/**/*.sig
+
+# Python / IDE / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
